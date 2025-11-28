@@ -3,3 +3,7 @@ vendor/
 .env.local
 *.log
 .DS_Store
+node_modules/
+.vscode/
+.idea/
+*.sql.backup

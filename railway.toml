@@ -2,4 +2,8 @@
 builder = "NIXPACKS"
 
 [deploy]
-startCommand = "php -S 0.0.0.0:$PORT -t public"
+# Start command untuk PHP built-in server
+# Railway otomatis set PORT environment variable
+startCommand = "php -S 0.0.0.0:$PORT -t ."
+restartPolicyType = "ON_FAILURE"
+restartPolicyMaxRetries = 10
